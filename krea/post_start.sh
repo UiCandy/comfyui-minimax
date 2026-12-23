@@ -37,6 +37,7 @@ dl $H/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_base_int8_co
 dl $H/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_int8_convrot.safetensors models/diffusion_models/moss_image_sft_int8_convrot.safetensors
 dl $H/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_int8_convrot.safetensors models/text_encoders/qwen3.5_9b_int8_convrot.safetensors
 dl $H/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae.safetensors models/vae/flux2-vae.safetensors
+dl $H/Comfy-Org/MOSS-Image/resolve/main/loras/moss_image_edit_lora_rank_64_bf16.safetensors models/loras/moss_image_edit_lora_rank_64_bf16.safetensors
 dl $H/conradlocke/krea2-identity-edit/resolve/main/krea2_identity_edit_v1_2.safetensors models/loras/krea2_identity_edit_v1_2.safetensors
 dl $H/uzumix/krea2filterbypass3.safetensors/resolve/main/krea2filterbypass3.safetensors models/loras/krea2filterbypass3.safetensors
 
