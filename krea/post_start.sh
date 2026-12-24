@@ -60,6 +60,7 @@ civ '3517865?fileId=3435328' models/loras/rave_influencer_moss.safetensors
 civ '3413867?fileId=3306428' models/loras/Capitan01R_Krea2_TextFusion_Refusal_Reduction.safetensors
 civ '3480608?fileId=3387122' models/loras/SHEM_Hahaiah_Influencer_Journey_krea2.safetensors
 civ '3478287?fileId=3386754' models/diffusion_models/BigLoveKreaLife3_txt2img_fp8mixed.safetensors
+civ '3529366?fileId=3450170' models/loras/leahzLatinaInstagramModel_v1.safetensors
 
 # ---------------------------------------------------------------- launch
 cd "$COMFY" || exit 1
