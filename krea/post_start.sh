@@ -55,6 +55,8 @@ civ '3519436?fileId=3437339' models/loras/bimboficationLip_krea2.safetensors
 civ '3490151?fileId=3399355' models/loras/influencergram_v35.safetensors
 civ '3386302?fileId=3275161' models/loras/Miranda_Cho_Krea2_v1_000001250.safetensors
 civ '3368974?fileId=3257041' models/loras/BSY-Char042-krea2-bsy042-R32.safetensors
+civ '3517788?fileId=3435230' models/loras/rave_influencer_krea2.safetensors
+civ '3517865?fileId=3435328' models/loras/rave_influencer_moss.safetensors
 
 # ---------------------------------------------------------------- launch
 cd "$COMFY" || exit 1
