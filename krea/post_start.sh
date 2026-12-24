@@ -58,6 +58,7 @@ civ '3368974?fileId=3257041' models/loras/BSY-Char042-krea2-bsy042-R32.safetenso
 civ '3517788?fileId=3435230' models/loras/rave_influencer_krea2.safetensors
 civ '3517865?fileId=3435328' models/loras/rave_influencer_moss.safetensors
 civ '3413867?fileId=3306428' models/loras/Capitan01R_Krea2_TextFusion_Refusal_Reduction.safetensors
+civ '3480608?fileId=3387122' models/loras/SHEM_Hahaiah_Influencer_Journey_krea2.safetensors
 
 # ---------------------------------------------------------------- launch
 cd "$COMFY" || exit 1
