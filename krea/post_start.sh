@@ -53,6 +53,7 @@ civ '3517138?fileId=3434393' models/loras/kera2_Unlocked_V4.safetensors
 civ '3520226?fileId=3438258' models/loras/assbitchInstagramBabeThin_v1.safetensors
 civ '3519436?fileId=3437339' models/loras/bimboficationLip_krea2.safetensors
 civ '3490151?fileId=3399355' models/loras/influencergram_v35.safetensors
+civ '3386302?fileId=3275161' models/loras/Miranda_Cho_Krea2_v1_000001250.safetensors
 
 # ---------------------------------------------------------------- launch
 cd "$COMFY" || exit 1
