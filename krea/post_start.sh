@@ -61,6 +61,11 @@ civ '3413867?fileId=3306428' models/loras/Capitan01R_Krea2_TextFusion_Refusal_Re
 civ '3480608?fileId=3387122' models/loras/SHEM_Hahaiah_Influencer_Journey_krea2.safetensors
 civ '3478287?fileId=3386754' models/diffusion_models/BigLoveKreaLife3_txt2img_fp8mixed.safetensors
 civ '3496321?fileId=3407500' models/diffusion_models/FinePorn_V7_FP8.safetensors
+civ '3463368?fileId=3384493' models/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors
+civ '3463368?fileId=3384497' models/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors
+civ '3463368?fileId=3384496' models/vae/minimax_h3_image_vae_fp16.safetensors
+civ '3504708?fileId=3418153' models/loras/H3I_Personnages_E8.safetensors
+civ '3499247?fileId=3411314' models/loras/WomanHands_Helper_Minimax_H3_Kyolab_v1.safetensors
 civ '3529366?fileId=3450170' models/loras/leahzLatinaInstagramModel_v1.safetensors
 
 # ---------------------------------------------------------------- launch
