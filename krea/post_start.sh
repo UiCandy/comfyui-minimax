@@ -66,6 +66,9 @@ civ '3463368?fileId=3384497' models/text_encoders/qwen3vl_32b_minimax_h3_int8_co
 civ '3463368?fileId=3384496' models/vae/minimax_h3_image_vae_fp16.safetensors
 civ '3504708?fileId=3418153' models/loras/H3I_Personnages_E8.safetensors
 civ '3499247?fileId=3411314' models/loras/WomanHands_Helper_Minimax_H3_Kyolab_v1.safetensors
+civ '3461837?fileId=3364132' models/loras/Ping361.safetensors
+civ '3529877?fileId=3450812' models/loras/Ping_H3.safetensors
+civ '3531326?fileId=3453210' models/text_encoders/NodeNinoLabs-4B-Roleplay-Heretic-Encoder-v4-fp8.safetensors
 civ '3529366?fileId=3450170' models/loras/leahzLatinaInstagramModel_v1.safetensors
 
 # ---------------------------------------------------------------- launch
